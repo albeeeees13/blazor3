@@ -1,0 +1,24 @@
+@page "/MiVista"
+@using blazor3.components.Data
+@rendermode InteractiveServer
+@inject Servicios.ServicioControlador ServicioControlador
+
+
+
+<h3>Juegos</h3>
+
+<ul>
+    @foreach (var j in juegos)
+    {
+        <li>@j.Nombre
+            @j.jugado ? "ya jugado" : "Pendiente"
+        </li>
+    }
+</ul>
+
+@code {
+    private List<Juego> juegos = new();
+    private Juego nerJuego = new();
+
+
+}
